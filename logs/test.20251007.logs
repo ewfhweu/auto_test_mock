@@ -1,0 +1,40 @@
+INFO - 2025-10-07 14:50:32,664 - sendrequest.py:135 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-07 14:50:32,664 - sendrequest.py:136 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-07 14:50:32,664 - sendrequest.py:137 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-07 14:50:32,665 - sendrequest.py:138 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-07 14:50:32,665 - sendrequest.py:139 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-07 14:50:32,665 - sendrequest.py:140 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-07 14:50:32,666 - sendrequest.py:144 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-07 14:50:34,714 - sendrequest.py:110 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-07 14:51:36,022 - sendrequest.py:135 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-07 14:51:36,022 - sendrequest.py:136 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-07 14:51:36,022 - sendrequest.py:137 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-07 14:51:36,023 - sendrequest.py:138 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-07 14:51:36,023 - sendrequest.py:139 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-07 14:51:36,023 - sendrequest.py:140 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-07 14:51:36,024 - sendrequest.py:144 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-07 14:51:38,049 - sendrequest.py:110 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-07 14:53:26,029 - sendrequest.py:135 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-07 14:53:26,029 - sendrequest.py:136 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-07 14:53:26,030 - sendrequest.py:137 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-07 14:53:26,030 - sendrequest.py:138 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-07 14:53:26,030 - sendrequest.py:139 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-07 14:53:26,030 - sendrequest.py:140 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-07 14:53:26,031 - sendrequest.py:144 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-07 14:53:28,077 - sendrequest.py:110 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-07 14:54:14,728 - sendrequest.py:135 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-07 14:54:14,729 - sendrequest.py:136 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-07 14:54:14,729 - sendrequest.py:137 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-07 14:54:14,729 - sendrequest.py:138 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-07 14:54:14,729 - sendrequest.py:139 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-07 14:54:14,729 - sendrequest.py:140 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-07 14:54:14,730 - sendrequest.py:144 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-07 14:54:16,759 - sendrequest.py:110 -[sendrequest:send_request] - ConnectionError--连接异常
+INFO - 2025-10-07 14:55:06,554 - sendrequest.py:135 -[sendrequest:run_main] - 接口名称：用户登录
+INFO - 2025-10-07 14:55:06,555 - sendrequest.py:136 -[sendrequest:run_main] - 请求地址：http://127.0.0.1:8787/dar/user/login
+INFO - 2025-10-07 14:55:06,555 - sendrequest.py:137 -[sendrequest:run_main] - 请求方式：post
+INFO - 2025-10-07 14:55:06,556 - sendrequest.py:138 -[sendrequest:run_main] - 测试用例名称：用户名和密码正确登录验证
+INFO - 2025-10-07 14:55:06,556 - sendrequest.py:139 -[sendrequest:run_main] - 请求头：{'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8'}
+INFO - 2025-10-07 14:55:06,556 - sendrequest.py:140 -[sendrequest:run_main] - Cookie：None
+INFO - 2025-10-07 14:55:06,557 - sendrequest.py:144 -[sendrequest:run_main] - 请求参数：{'data': {'user_name': 'test01', 'passwd': 'admin123'}}
+ERROR - 2025-10-07 14:55:08,600 - sendrequest.py:110 -[sendrequest:send_request] - ConnectionError--连接异常
